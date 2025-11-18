@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Instituto “Liliana Dimitrova”</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Navegación -->
+  <nav>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#investigacion">Investigación</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#colaboraciones">Colaboraciones</a></li>
+      <li><a href="#publicaciones">Publicaciones</a></li>
+      <li><a href="#noticias">Noticias</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Inicio -->
+  <section id="inicio">
+    <h1>Instituto de Investigaciones Hortícolas “Liliana Dimitrova”</h1>
+    <p>Fundado en 1971 como Finca Experimental Hortícola en Güira de Melena. Trasladado en 1981 a Quivicán como Estación Experimental, y constituido como Instituto en 1985 por la Resolución No. 429 del Ministerio de la Agricultura.</p>
+    <h2>Misión</h2>
+    <p>Proveer la base científico técnica a las cadenas productivas de hortalizas, fibras, flores y plantas condimentosas.</p>
+    <h2>Visión</h2>
+    <p>Organización reconocida nacional e internacionalmente por sus aportes al desarrollo sostenible.</p>
+  </section>
+
+  <!-- Investigación -->
+  <section id="investigacion">
+    <h2>Investigación</h2>
+    <h3>Áreas de investigación</h3>
+    <ul>
+      <li>Fitomejoramiento y conservación de recursos fitogenéticos</li>
+      <li>Manejo integrado de sistemas productivos</li>
+      <li>Tecnología de cultivo protegido</li>
+      <li>Agroecología y producciones limpias</li>
+      <li>Manejo postcosecha</li>
+      <li>Desarrollo rural</li>
+    </ul>
+    <p>Perfil académico: <a href="https://orcid.org/0009-0002-9875-5155" target="_blank">ORCID</a></p>
+    <h3>Líneas principales</h3>
+    <p>Más de 30 años de experiencia en mejoramiento genético de tomate y asesoría a productores.</p>
+  </section>
+
+  <!-- Proyectos -->
+  <section id="proyectos">
+    <h2>Proyectos</h2>
+    <h3>Actuales</h3>
+    <ul>
+      <li>Mejora genética de tomate, pepino, berenjena y pimiento</li>
+      <li>Uso de microorganismos benéficos</li>
+      <li>Producción sostenible y exportación de chile habanero</li>
+      <li>Colaboraciones con KOICA y Belarus</li>
+    </ul>
+    <h3>Finalizados</h3>
+    <ul>
+      <li>Genotecnia en Venezuela</li>
+      <li>BETOCARIB</li>
+      <li>Obtención de cultivares resistentes</li>
+      <li>Producción protegida en condiciones tropicales</li>
+    </ul>
+  </section>
+
+  <!-- Colaboraciones -->
+  <section id="colaboraciones">
+    <h2>Colaboraciones Internacionales</h2>
+    <ul>
+      <li>Bielorrusia, China, Venezuela, Japón, España</li>
+    </ul>
+  </section>
+
+  <!-- Publicaciones -->
+  <section id="publicaciones">
+    <h2>Publicaciones</h2>
+    <p>Artículos científicos, libros y conferencias desde 1997 hasta 2025.</p>
+  </section>
+
+  <!-- Noticias -->
+  <section id="noticias">
+    <h2>Noticias</h2>
+    <ul>
+      <li>ACTAF Agroecología 2025</li>
+      <li>8th International Scientific Conference</li>
+      <li>Simposios y Ferias Internacionales</li>
+      <li>Premios nacionales y provinciales</li>
+    </ul>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p><strong>Dirección:</strong> Carretera Bejucal – Quivicán. Km 33 ½, Quivicán, Mayabeque, Cuba</p>
+    <p><strong>Correo:</strong> <a href="mailto:giselarodriguez1967@gmail.com">giselarodriguez1967@gmail.com</a></p>
+    <p><strong>Teléfono:</strong> <a href="tel:+5350914372">+53 50914372</a></p>
+  </section>
+
+</body>
+</html>
